@@ -31,7 +31,10 @@ jobs:
         run: test "$REPOSITORY_PRIVATE" = false
       - run: uv sync --locked
       - name: Build source and wheel from source
-        run: uv build --no-sources
+        run: |
+          python3 -m venv "$RUNNER_TEMP/native-build"
+          "$RUNNER_TEMP/native-build/bin/python" -m pip install --require-hashes -r .ci/bootstrap.txt
+          "$RUNNER_TEMP/native-build/bin/ev" build --backend declared --dist dist .
       - name: Verify release identity and installed distributions
         env:
           RELEASE_TAG: ${{ github.event.release.tag_name }}

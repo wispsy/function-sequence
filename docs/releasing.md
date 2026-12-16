@@ -5,12 +5,12 @@ The distribution is `function-sequence`, the Python import is `function_sequence
 
 ## Candidate verification
 
-Use Python 3.14 and the committed lockfile:
+Use Python 3.14, the build tools pinned in .ci/bootstrap.txt, and the committed lockfile.
 
 ```console
 uv sync --locked
 uv run --locked python -m unittest discover -s tests -v
-uv build --no-sources
+ev build --backend declared --dist dist .
 uv run --locked python scripts/check_distribution.py dist --tag v0.2.0
 uvx --from twine twine check --strict dist/*
 ```

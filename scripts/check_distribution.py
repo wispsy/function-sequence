@@ -22,10 +22,10 @@ PACKAGE_FILES = {
     "errors.py", "expressions.py", "operations.py", "pipeline.py", "workflow.py", "application.py", "workflow_cli.py", "terminal.py", "_validation.py", "_budget.py", "py.typed", "runtime.py", "storage.py", "values.py",
 }
 SUPPORT_FILES = {
-    "LICENSE.md", "README.md", "pyproject.toml", "pyproject.toml.orig", "PKG-INFO",
+    ".ci/bootstrap.txt", "LICENSE.md", "README.md", "pyproject.toml", "PKG-INFO",
     *{f"specification/{name}.schema.json" for name in ("contract", "expression", "operation", "workflow", "sequence", "execution")},
     "specification/semantics.md", "conformance/values.json", "docs/storage.md", "examples/__init__.py", "examples/greeting.py", "examples/text.json", "examples/text.toml", "examples/text_operations.py",
-    "docs/releasing.md", "docs/provenance.md", "docs/sequences.md", "docs/workflows.md", "docs/terminal.md", "terminal_tests/test_terminal.py",
+    "docs/assets/function-sequence-avatar.png", "docs/releasing.md", "docs/provenance.md", "docs/sequences.md", "docs/workflows.md", "docs/terminal.md", "terminal_tests/test_terminal.py",
     "scripts/check_distribution.py", "scripts/check_specification.py", "tests/lifecycle_worker.py",
     *{f"tests/test_{name}.py" for name in ("async", "cli", "composites", "conformance", "definitions", "documentation", "execution_limits", "expressions", "operation_boundaries", "operations", "pipeline", "pipeline_execution", "pipeline_recovery", "workflow", "workflow_cli", "application", "runtime", "storage")},
 }

@@ -1,4 +1,13 @@
-# Function Sequence
+<table>
+  <tr>
+    <td><img src="docs/assets/function-sequence-avatar.png" width="75" alt="" /></td>
+    <td>
+      <h1>function-sequence</h1>
+      <a href="https://pypi.org/project/function-sequence/"><img src="https://img.shields.io/pypi/v/function-sequence" alt="PyPI" /></a>
+      <a href="https://pypi.org/project/function-sequence/"><img src="https://img.shields.io/pypi/pyversions/function-sequence" alt="Supported Python versions" /></a>
+    </td>
+  </tr>
+</table>
 
 Define, bind and execute computational compositions independently of capability discovery. Native sequences, explicit pipelines and passive JSON/TOML workflows share one sequential lifecycle with cooperative pause, asynchronous execution and durable recovery.
 
@@ -9,7 +18,9 @@ python -m pip install function-sequence==0.2.0
 python -m pip install "function-sequence[cli]==0.2.0"
 ```
 
-## Compose ordinary functions
+## Quickstart
+
+### Compose ordinary functions
 
 ```python
 from function_sequence import Input, NativeResolver, Pipeline, Ref, Step
@@ -74,7 +85,7 @@ Install `[cli]` for workflow presentation and `[terminal]` on Python 3.14+ for C
 uv run --python 3.11 --locked python -m unittest discover -s tests -v
 uv run --python 3.14 --locked --extra terminal python -m unittest discover -s terminal_tests -v
 uv run --python 3.11 --locked --group spec python scripts/check_specification.py
-uv build --out-dir dist
+ev build --backend declared --dist dist .
 uv run --python 3.11 --locked python scripts/check_distribution.py dist
 ```
 

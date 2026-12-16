@@ -26,11 +26,11 @@ Issues = "https://github.com/wispsy/function-sequence/issues"
 function-sequence = "function_sequence.cli:main"
 
 [build-system]
-requires = ["uv_build>=0.12.19,<0.13.0"]
-build-backend = "uv_build"
+requires = ["evok-build==0.2.0"]
+build-backend = "evok_build.backend"
 
-[tool.uv.build-backend]
-source-include = ["specification/**", "conformance/**", "terminal_tests/*.py", "docs/*.md", "examples/*.py", "examples/*.json", "examples/*.toml", "tests/*.py", "scripts/*.py"]
+[tool.evok-build]
+source-include = [".ci/bootstrap.txt", "specification/**", "conformance/**", "terminal_tests/*.py", "docs/*.md", "docs/assets/function-sequence-avatar.png", "examples/*.py", "examples/*.json", "examples/*.toml", "tests/*.py", "scripts/*.py"]
 
 [dependency-groups]
 spec = ["jsonschema>=4.23,<5"]
