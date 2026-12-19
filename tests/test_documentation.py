@@ -11,7 +11,7 @@ import unittest
 class DocumentationTests(unittest.TestCase):
     def test_readme_python_examples(self):
         root = Path(__file__).resolve().parents[1]
-        snippets = re.findall(r"```python\n(.*?)\n```", (root / "README.md").read_text(), re.S)
+        snippets = re.findall(r"```python\n(.*?)\n```", (root / "README.md").read_text(encoding="utf-8"), re.S)
         self.assertEqual(len(snippets), 2)
         previous = Path.cwd()
         with tempfile.TemporaryDirectory() as directory, redirect_stdout(StringIO()):

@@ -1,6 +1,6 @@
 [project]
 name = "function-sequence"
-version = "0.2.0"
+version = "0.2.1"
 description = "Explicit computational composition, passive workflows and durable execution."
 license = "MIT"
 license-files = ["LICENSE.md"]

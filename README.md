@@ -1,10 +1,13 @@
 <table>
   <tr>
-    <td><img src="docs/assets/function-sequence-avatar.png" width="75" alt="" /></td>
-    <td>
+    <td valign="middle">
+      <img src="https://raw.githubusercontent.com/wispsy/function-sequence/main/docs/assets/function-sequence-avatar.png" width="75" alt="function-sequence mark" />
+    </td>
+    <td valign="middle">
       <h1>function-sequence</h1>
-      <a href="https://pypi.org/project/function-sequence/"><img src="https://img.shields.io/pypi/v/function-sequence" alt="PyPI" /></a>
-      <a href="https://pypi.org/project/function-sequence/"><img src="https://img.shields.io/pypi/pyversions/function-sequence" alt="Supported Python versions" /></a>
+      <a href="https://github.com/wispsy/function-sequence/actions/workflows/ci.yml"><img src="https://img.shields.io/badge/CI%20%F0%9F%8D%91-private-blue" alt="CI 🍑 | private" /></a>
+      <a href="https://pypi.org/project/function-sequence/"><img src="https://img.shields.io/pypi/v/function-sequence" alt="pypi | version" /></a>
+      <a href="#quickstart"><img src="https://img.shields.io/badge/python-3.11%2B-blue" alt="python | 3.11+" /></a>
     </td>
   </tr>
 </table>
@@ -14,11 +17,14 @@ Define, bind and execute computational compositions independently of capability 
 Python 3.11+; no base runtime dependencies. The distribution and command are `function-sequence`; Python imports use `function_sequence`.
 
 ```sh
-python -m pip install function-sequence==0.2.0
+python -m pip install function-sequence==0.2.1
 python -m pip install "function-sequence[cli]==0.2.0"
 ```
 
 ## Quickstart
+
+In a compatible [Evok](https://github.com/wispsy/evok) project, run
+`ev add function-sequence` followed by `ev install`.
 
 ### Compose ordinary functions
 
@@ -68,7 +74,7 @@ Completed work is not replayed by ordinary resume. A crash, exception, cancellat
 
 ## Passive documents and hosts
 
-The [workflow guide](docs/workflows.md) covers schema-2 JSON/TOML documents, explicit resolvers, native command hosts and the optional Carets frontend. Valuable schema-1 documents are decoded explicitly as data. Parsing and inspection do not discover or invoke implementations.
+The [workflow guide](https://github.com/wispsy/function-sequence/blob/main/docs/workflows.md) covers schema-2 JSON/TOML documents, explicit resolvers, native command hosts and the optional Carets frontend. Valuable schema-1 documents are decoded explicitly as data. Parsing and inspection do not discover or invoke implementations.
 
 ```sh
 function-sequence workflow inspect examples/text.json
@@ -89,6 +95,6 @@ ev build --backend declared --dist dist .
 uv run --python 3.11 --locked python scripts/check_distribution.py dist
 ```
 
-CI verifies base Linux/macOS/Windows behavior, optional workflow/terminal hosts, local schema conformance and isolated installed artifacts. The base wheel has no mandatory runtime dependencies. Schema qualification uses a development-only validator. See [native sequence details](docs/sequences.md), [storage](docs/storage.md), [releasing](docs/releasing.md) and [source provenance](docs/provenance.md).
+CI verifies base Linux/macOS/Windows behavior, optional workflow/terminal hosts, local schema conformance and isolated installed artifacts. The base wheel has no mandatory runtime dependencies. Schema qualification uses a development-only validator. See [native sequence details](https://github.com/wispsy/function-sequence/blob/main/docs/sequences.md), [storage](https://github.com/wispsy/function-sequence/blob/main/docs/storage.md), [releasing](https://github.com/wispsy/function-sequence/blob/main/docs/releasing.md) and [source provenance](https://github.com/wispsy/function-sequence/blob/main/docs/provenance.md).
 
 Version 0.2.0 consolidates the useful sequence, pipeline and workflow implementations. No `func_seq`, `moveset` or `scriptty` compatibility import/distribution is provided. Hypnosis adopts the new foundation and Hidden Moves integration; other consumer adoption and native JavaScript execution remain separate work.
